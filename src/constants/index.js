@@ -3,9 +3,9 @@ import project2 from "../assets/projects/project-2.png";
 import project3 from "../assets/projects/project-3.png";
 import project4 from "../assets/projects/project-4.jpg";
 
-export const HERO_CONTENT = `I am a passionate full stack developer with a knack for crafting robust and scalable web applications. With 5 years of hands-on experience, I have honed my skills in front-end technologies like React and Next.js, as well as back-end technologies like Node.js, MySQL, PostgreSQL, and MongoDB. My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experiences.`;
+export const HERO_CONTENT = `I am a passionate full stack developer with a knack for crafting robust and scalable web applications. With hands-on experience, I have honed my skills in front-end technologies like javaScript,React as well as back-end technologies like Express.js, MongoDB. My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experiences.`;
 
-export const ABOUT_TEXT = `I’m a passionate and versatile Full Stack Developer with a strong interest in building responsive and user-friendly web applications. I’ve gained hands-on experience working with technologies like React,s Express, and MongoDB, and I’m constantly expanding my skills through real-world projects and continuous learning.
+export const ABOUT_TEXT = `I’m a passionate and versatile Full Stack Developer with a strong interest in building responsive and user-friendly web applications. I’ve gained hands-on experience working with technologies like React Express.js, and MongoDB, and I’m constantly expanding my skills through real-world projects and continuous learning.
 
 My journey in web development started with a curiosity to understand how modern websites and applications work, which has now grown into a focused career path. I enjoy turning ideas into functional and visually appealing solutions, and I thrive in collaborative environments where I can learn and contribute.
 
