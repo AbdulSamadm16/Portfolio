@@ -5,6 +5,7 @@ import project4 from "../assets/projects/project-4.jpg";
 
 export const HERO_CONTENT = `I am a passionate full stack developer with a knack for crafting robust and scalable web applications. With hands-on experience, I have honed my skills in front-end technologies like javaScript,React as well as back-end technologies like Express.js, MongoDB. My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experiences.`;
 
+
 export const ABOUT_TEXT = `I’m a passionate and versatile Full Stack Developer with a strong interest in building responsive and user-friendly web applications. I’ve gained hands-on experience working with technologies like React Express.js, and MongoDB, and I’m constantly expanding my skills through real-world projects and continuous learning.
 
 My journey in web development started with a curiosity to understand how modern websites and applications work, which has now grown into a focused career path. I enjoy turning ideas into functional and visually appealing solutions, and I thrive in collaborative environments where I can learn and contribute.
@@ -19,6 +20,7 @@ export const EXPERIENCES = [
     description: `Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.`,
     technologies: ["Javascript", "React.js", "Next.js", "mongoDB"],
   },
+
   {
     year: "2022 - 2023",
     role: "Frontend Developer",
@@ -26,6 +28,7 @@ export const EXPERIENCES = [
     description: `Designed and developed user interfaces for web applications using Next.js and React. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
     technologies: ["HTML", "CSS", "Vue.js", "mySQL"],
   },
+
   {
     year: "2021 - 2022",
     role: "Full Stack Developer",
@@ -33,6 +36,7 @@ export const EXPERIENCES = [
     description: `Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.`,
     technologies: ["Python", "Svelte", "Three.js", "Postgres"],
   },
+  
   {
     year: "2020 - 2021",
     role: "Software Engineer",
@@ -55,7 +59,7 @@ export const PROJECTS = [
     title: "Wordle Game",
     image: project2,
     description:
-      "Built an interactive, modular gameplay experience powered by React Hooks, featuring dynamic real-time feedback for enhanced user engagement.k",
+    "Built an interactive, modular gameplay experience powered by React Hooks, featuring dynamic real-time feedback for enhanced user engagement.k",
     technologies: ["HTML", "CSS", "React",],
     link:"https://wordle-game-two-wine.vercel.app/"
   },
